@@ -1,0 +1,10 @@
+C:\Users\UCC20404\source\repos\Semana09_JP_EstDat\Ejecucion\bin\Debug\Ejecucion.exe.config
+C:\Users\UCC20404\source\repos\Semana09_JP_EstDat\Ejecucion\bin\Debug\Ejecucion.exe
+C:\Users\UCC20404\source\repos\Semana09_JP_EstDat\Ejecucion\bin\Debug\Ejecucion.pdb
+C:\Users\UCC20404\source\repos\Semana09_JP_EstDat\Ejecucion\bin\Debug\Clases.dll
+C:\Users\UCC20404\source\repos\Semana09_JP_EstDat\Ejecucion\bin\Debug\Clases.pdb
+C:\Users\UCC20404\source\repos\Semana09_JP_EstDat\Ejecucion\obj\Debug\Ejecucion.csproj.AssemblyReference.cache
+C:\Users\UCC20404\source\repos\Semana09_JP_EstDat\Ejecucion\obj\Debug\Ejecucion.csproj.CoreCompileInputs.cache
+C:\Users\UCC20404\source\repos\Semana09_JP_EstDat\Ejecucion\obj\Debug\Ejecucion.csproj.Up2Date
+C:\Users\UCC20404\source\repos\Semana09_JP_EstDat\Ejecucion\obj\Debug\Ejecucion.exe
+C:\Users\UCC20404\source\repos\Semana09_JP_EstDat\Ejecucion\obj\Debug\Ejecucion.pdb
